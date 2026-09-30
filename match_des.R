@@ -18,8 +18,8 @@ col = c('strategy',
         'clog_upper')
 # Ensure data is available
 beta = log(1.5)
-resa1 = read.csv("match_resA1_pw.csv")
-resa2 = read.csv("match_resA2_pw.csv")
+resa1 = read.csv("match_resA1_500_pw.csv")
+resa2 = read.csv("match_resA2_500_pw.csv")
 res <- rbind(resa1[,c(col)],resa2[,c(col)])
 #beta = log(1.5)
 #resa4 = read.csv("match_resA1_pw.csv")
@@ -191,7 +191,7 @@ plot_coverage <- ggplot(coverage_df, aes(x = event.prob, y = prop, fill = strat_
 # Save plots
 # ============================================================================
 # Save as PDF with multiple pages
-pdf("des/plot_typ2_200.pdf", width = 12, height = 8)
+pdf("des/plot_typ2_500.pdf", width = 12, height = 8)
 
 print(plot_type1_mh)
 print(plot_type1_clog)
